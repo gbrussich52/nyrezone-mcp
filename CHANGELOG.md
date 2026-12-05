@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Raise the `engines.node` floor from `>=20` to `>=22.20`. Node 20 is end of life and cannot negotiate hybrid ML-KEM TLS. This is a packaging constraint only; no runtime behavior changes. Not published yet.
+
 ## 0.2.0 - 2026-10-29 (unpublished)
 
 - Remove the prior FAR-times-lot-area-minus-gross-building-area calculation for

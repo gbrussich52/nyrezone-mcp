@@ -12,7 +12,7 @@ It exposes only data that is already public and unauthenticated. No owner names,
 
 ## Install
 
-Requires Node 20+.
+Requires Node 22.20+.
 
 ```bash
 npx -y nyrezone-mcp

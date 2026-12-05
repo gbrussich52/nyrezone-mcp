@@ -13,7 +13,7 @@
     "dev": "tsc -p tsconfig.json --watch",
     "prepare": "tsc -p tsconfig.json"
   },
-  "engines": { "node": ">=20" },
+  "engines": { "node": ">=22.20" },
   "dependencies": {
     "@modelcontextprotocol/server": "2.4.0",
     "zod": "4.6.7"
